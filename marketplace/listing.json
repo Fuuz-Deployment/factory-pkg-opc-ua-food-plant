@@ -11,14 +11,14 @@
       "alt": "Factory Sim OPC UA Food Plant Package: the Fuuz package for the Food plant (OPC UA) simulator"
     },
     "description": [
-      "Part 2 of 2. This Fuuz package connects your tenant to the Food plant (OPC UA) simulator, which is Part 1 (the Factory Sim OPC UA Food Plant listing) and runs in Docker on your own computer. It adds 1 device, 11 device subscriptions, 3 data flows and 1 screen, bound to the device gateway the Factory Simulation Suite installs and pairs as sims-gateway.",
+      "Part 2 of 2. This Fuuz package connects your tenant to the Food plant (OPC UA) simulator, which is Part 1 (the Factory Sim OPC UA Food Plant listing) and runs in Docker on your own computer. It adds 1 device, 4 data flows and 1 screen, bound to the device gateway the Factory Simulation Suite installs and pairs as sims-gateway.",
       "The simulator: a fluid-milk dairy on OPC UA: silos, an HTST pasteurizer (a food-safety CCP), a PackML filling line with an MES interface (order download handshake, andon light, good count, heartbeat), CIP, refrigeration, utilities. 189 tags. Use it for the everyday OPC UA plant: subscriptions, OEE, label printing off the filler, MES order download. Bootcamp courses 1, 4 and 11, and the MES developer course.",
       "Order of install: the Factory Simulation Suite once (installer, launch panel, gateway), then the simulator from the launch panel, pair the gateway with your tenant once, then this package into the same tenant."
     ],
     "highlights": [
       {
         "title": "Ready-made devices on sims-gateway",
-        "body": "1 device, 11 device subscriptions, 3 data flows and 1 screen, already pointed at the simulator's ports on the suite's device gateway."
+        "body": "1 device, 4 data flows and 1 screen, already pointed at the simulator's ports on the suite's device gateway."
       },
       {
         "title": "A live dashboard",
@@ -64,7 +64,7 @@
         "image": ""
       },
       {
-        "text": "Install this package (Plant Sim OPC UA Food Plant@1.3.2.fuuz) into the same tenant.",
+        "text": "Install this package (Plant Sim OPC UA Food Plant@1.3.3.fuuz) into the same tenant.",
         "image": ""
       },
       {
